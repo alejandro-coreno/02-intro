@@ -26,12 +26,13 @@
 
 @if(Model.Proyectos is not null)
 {
-    <div class="text-center">
-        <h1>Mis trabajos recientes</h1>
-        <p>Aqui puedes ver mis trabajos más recientes</p>
-    </div>
+    <div class="container">
+        <div class="text-center py-3">
+            <h1>Mis trabajos recientes</h1>
+            <p>Aqui puedes ver mis trabajos más recientes</p>
+        </div>
 
-    <div class="row row-cols-1 row-cols-md-3">
+        <div class="row row-cols-1 row-cols-md-3">
             @foreach(var proyecto in Model.Proyectos)
             {
                 <div class="col">
@@ -49,5 +50,6 @@
                     </div>
                 </div>
             }
+        </div>
     </div>
 }

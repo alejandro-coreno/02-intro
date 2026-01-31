@@ -10,9 +10,9 @@ namespace _02_intro.Models
 {
     public class Proyecto
     {
-        public required string Titulo { get; set; }
-        public required string Descripcion { get; set; }
-        public required string ImageUrl { get; set; }
-        public required string Link { get; set; }
+        public required string Titulo { get; set; } = string.Empty;
+        public required string Descripcion { get; set; } = string.Empty;
+        public required string ImageUrl { get; set; } = string.Empty;
+        public required string Link { get; set; } = string.Empty;
     }
 }

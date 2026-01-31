@@ -22,7 +22,7 @@ public class HomeController : Controller
     // Enviamos el objeto Persona a la vista para ser mostrado
     public IActionResult Index()
     {
-        var proyectos = obtenerPoryectos();
+        var proyectos = obtenerProyectos().Take(3).ToList();
         var modelo = new HomeIndexViewModel(){Proyectos = proyectos};
         return View(modelo);
     }
@@ -42,7 +42,7 @@ public class HomeController : Controller
     // Metodo privado para obtener una lista de proyectos
     // Retorna una lista de objetos Proyecto con datos predefinidos
     // Estos datos pueden ser utilizados para mostrar en la vista principal
-    private List<Proyecto> obtenerPoryectos()
+    private List<Proyecto> obtenerProyectos()
     {
         return new List<Proyecto>()
         {
