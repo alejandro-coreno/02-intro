@@ -1,7 +1,12 @@
+using _02_intro.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+// Creacion de servicios para poder realizar la inyeccion de dependencias
+builder.Services.AddTransient<ProyectosRepo>();
 
 var app = builder.Build();
 

@@ -9,9 +9,15 @@ public class HomeController : Controller
 {
     private readonly ILogger<HomeController> _logger;
 
-    public HomeController(ILogger<HomeController> logger)
+    // Inyeccion de dependencias del repositorio de proyectos
+    private readonly ProyectosRepo _proyectosRepo;
+
+    // Constructor del controlador que recibe el logger y el repositorio de proyectos
+    // Asignamos los parametros a las variables privadas
+    public HomeController(ILogger<HomeController> logger, ProyectosRepo proyectosRepo)
     {
         _logger = logger;
+        _proyectosRepo = proyectosRepo;
     }
 
     // Conjunto de acciones para manejar las vistas principales del sitio web
@@ -23,8 +29,7 @@ public class HomeController : Controller
     // Enviamos el objeto Persona a la vista para ser mostrado
     public IActionResult Index()
     {
-        var repo = new ProyectosRepo();
-        var proyectos = repo.ObtenerProyectos().Take(3).ToList();  
+        var proyectos = _proyectosRepo.ObtenerProyectos().Take(3).ToList();  
         var modelo = new HomeIndexViewModel(){Proyectos = proyectos};
         return View(modelo);
     }
