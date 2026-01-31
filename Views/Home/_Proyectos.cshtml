@@ -1,0 +1,35 @@
+<!-- Indicamos el listado ya que esta vista se encarga de pintar una lista de proyectos -->
+@model IEnumerable<Proyecto>
+
+
+<!-- SI lo mantenemos asi el modelo es dinamico y no es fuertemente tipado -->
+@if (Model is not null)
+{
+    <div class="container">
+        <div class="text-center py-3">
+            <h1>Mis trabajos recientes</h1>
+            <p>Aqui puedes ver mis trabajos más recientes</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-3">
+            @foreach (var proyecto in Model)
+            {
+                <div class="col">
+                    <div class="card h-100">
+                        <img src="@proyecto.ImageUrl" alt="imagen proyecto" />
+
+                        <div class="card-body">
+                            <h5 class="card-title">@proyecto.Titulo</h5>
+                            <p class="text">@proyecto.Descripcion</p>
+                        </div>
+
+                        <div clas="card-footer">
+                            <a class="btn btn-primary" href="@proyecto.Link" target="_blank"
+                                rel="noopenner noreferrer">Visitar</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+}
