@@ -1,13 +1,14 @@
 
 
 using _02_intro.Models;
+using _02_intro.Services.Repository;
 
 namespace _02_intro.Services
 {
     // Esta clase puede ser utilizada para manejar operaciones relacionadas con proyectos
     // como obtener, agregar, actualizar o eliminar proyectos desde una fuente de datos
 
-    public class ProyectosRepo{
+    public class ProyectosRepo : IProyectoRepo{
         
 
         public List<Proyecto> ObtenerProyectos()
