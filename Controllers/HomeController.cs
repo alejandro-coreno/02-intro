@@ -1,7 +1,7 @@
 using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using _02_intro.Models;
-using _02_intro.Services;
+using _02_intro.Services.Repository;
 
 namespace _02_intro.Controllers;
 
@@ -10,11 +10,11 @@ public class HomeController : Controller
     private readonly ILogger<HomeController> _logger;
 
     // Inyeccion de dependencias del repositorio de proyectos
-    private readonly ProyectosRepo _proyectosRepo;
+    private readonly IProyectoRepo _proyectosRepo;
 
     // Constructor del controlador que recibe el logger y el repositorio de proyectos
     // Asignamos los parametros a las variables privadas
-    public HomeController(ILogger<HomeController> logger, ProyectosRepo proyectosRepo)
+    public HomeController(ILogger<HomeController> logger, IProyectoRepo proyectosRepo)
     {
         _logger = logger;
         _proyectosRepo = proyectosRepo;

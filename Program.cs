@@ -1,4 +1,5 @@
 using _02_intro.Services;
+using _02_intro.Services.Repository;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -6,7 +7,10 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllersWithViews();
 
 // Creacion de servicios para poder realizar la inyeccion de dependencias
-builder.Services.AddTransient<ProyectosRepo>();
+// Agregamos el servicio del repositorio de proyectos a la coleccion de servicios
+// Esto permite que el controlador HomeController pueda recibir una instancia de IProyectoRepo a traves de su constructor
+// Por lo cual podemos utilizar la implementacion ProyectosRepo para obtener los proyectos en el controlador
+builder.Services.AddTransient<IProyectoRepo, ProyectosRepo>();
 
 var app = builder.Build();
 
