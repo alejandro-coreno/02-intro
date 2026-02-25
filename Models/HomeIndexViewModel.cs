@@ -9,5 +9,9 @@ namespace _02_intro.Models
     public class HomeIndexViewModel
     {
         public required IEnumerable<Proyecto> Proyectos { get; set; }
+
+        public EjemploNewGuid? EjemploNewGuid_1 { get; set; }
+
+        public EjemploNewGuid? EjemploNewGuid_2 { get; set; }
     }
 }

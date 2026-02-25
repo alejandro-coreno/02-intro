@@ -12,6 +12,11 @@ builder.Services.AddControllersWithViews();
 // Por lo cual podemos utilizar la implementacion ProyectosRepo para obtener los proyectos en el controlador
 builder.Services.AddTransient<IProyectoRepo, ProyectosRepo>();
 
+// Agregamos los servicios para demostrar los diferentes tipos de ciclo de vida de los servicios
+builder.Services.AddTransient<ServicioTransitorio1>();
+builder.Services.AddScoped<ServicioDelimitado1>();
+builder.Services.AddSingleton<ServicioUnico1>();
+
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.

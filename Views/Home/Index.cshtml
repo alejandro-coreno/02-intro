@@ -11,11 +11,43 @@
 
 
     var nombres = new List<string>(){
-"Alejandro",
-"Luis",
-"Carlos"
-};
+            "Alejandro",
+            "Luis",
+            "Carlos"
+            };
 }
+
+
+<h2>Ejemplo 1</h2>
+
+<div>
+    Guid Transitorio <b style="color: red"> @Model.EjemploNewGuid_1.Transitorio </b> 
+</div>
+
+<div>
+    Guid Delimitado <b style="color: blue;">@Model.EjemploNewGuid_1.Delimitado</b>
+</div>
+
+<div>
+    Guid Unico <b style="color: green">@Model.EjemploNewGuid_1.Unico</b>
+</div>
+
+<hr />
+
+<h2>Ejemplo 2</h2>
+
+<div>
+    Guid Transitorio 2 <b style="color: red;">@Model.EjemploNewGuid_2.Transitorio</b>
+</div>
+
+<div>
+    Guid Delimitado 2 <b style="color: blue;">@Model.EjemploNewGuid_2.Delimitado</b>
+</div>
+
+<div>
+    Guid Unico 2 <b style="color: green">@Model.EjemploNewGuid_2.Unico</b>
+</div>
+
 
 <!-- Vista Parcial Presentacion-->
 <partial name="_Presentacion" />
