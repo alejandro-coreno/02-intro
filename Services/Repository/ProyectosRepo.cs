@@ -15,6 +15,13 @@ namespace _02_intro.Services
         {
             return new List<Proyecto>()
             {
+                new Proyecto()
+                {
+                    Titulo = "Proyecto 1",
+                    Descripcion = "Aplicacion de tareas",
+                    ImageUrl = "/img/proyecto1.webp",
+                    Link = "www.google.com"
+                },
                 
                 new Proyecto()
                 {
