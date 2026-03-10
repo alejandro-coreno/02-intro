@@ -119,7 +119,8 @@ namespace _02_intro.Controllers
         {
             return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
         }
-
     }
-
 }
+
+
+// con los stados
