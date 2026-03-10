@@ -1,0 +1,27 @@
+@{
+    ViewData["Title"] = "Contacto";
+}
+
+<h1>Formulario de contacto</h1>
+
+<!-- Creamos el formulario de contacto -->
+<form asp-controller="Home" asp-action="Contacto">
+    <div class="mb-3">
+        <label for="nombre" class="form-label">Nombre</label>
+        <input type="text" name="nombre" id="nombre" class="form-control" placeholder="Escribe tu nombre" />
+    </div>
+
+
+    <div class="mb-3">
+        <label for="email" class="form-label">Email:</label>
+        <input type="email" name="email" id="email" class="form-control" placeholder="ejemplo@ejemplo.com" />
+    </div>
+
+    <div class="mb-3">
+        <label for="comentario" class="form-label">Comentario:</label>
+        <textarea class="form-control" id="comentario" name="comentario" placeholder="Escribe tu comentario" rows="3"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Enviar</button>
+
+</form>

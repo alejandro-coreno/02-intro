@@ -114,6 +114,11 @@ namespace _02_intro.Controllers
             return View(modelo);
         }
 
+        public IActionResult Contacto()
+        {
+            return View();
+        }
+
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {
@@ -121,6 +126,5 @@ namespace _02_intro.Controllers
         }
     }
 }
-
 
 // con los stados
