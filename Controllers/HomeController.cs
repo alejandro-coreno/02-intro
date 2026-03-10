@@ -119,6 +119,19 @@ namespace _02_intro.Controllers
             return View();
         }
 
+        // Indicamos que esta acción maneja las peticiones POST de la vista de contacto
+        [HttpPost]
+        public IActionResult Contacto(ContactoViewModel contactoViewModel)
+        {
+            return RedirectToAction("Gracias");
+        }
+
+
+        public IActionResult Gracias()
+        {
+            return View();
+        }
+
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {

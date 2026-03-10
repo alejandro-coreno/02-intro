@@ -96,3 +96,4 @@
 /Users/alejandro/Desktop/net/02-intro/obj/Debug/net9.0/02-intro.pdb
 /Users/alejandro/Desktop/net/02-intro/obj/Debug/net9.0/02-intro.genruntimeconfig.cache
 /Users/alejandro/Desktop/net/02-intro/obj/Debug/net9.0/ref/02-intro.dll
+/Users/alejandro/Desktop/net/02-intro/obj/Debug/net9.0/02-intro.sourcelink.json
